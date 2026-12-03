@@ -233,5 +233,5 @@ if (estatisticasSection) {
     img.src = src;
   });
 
-  console.log("Luz Estetic Center website loaded successfully!");
+  console.log("Ilumina Estética website loaded successfully!");
 });
